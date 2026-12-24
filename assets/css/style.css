@@ -1347,8 +1347,32 @@ section {
         white-space: nowrap;
     }
 
-    .analysis-section table tbody tr th:first-child {
-        max-width: inherit;
+    .analysis-section table {
+        table-layout: fixed;
+    }
+
+    .analysis-section table tr th,
+    .analysis-section table tr td {
+        padding: .9rem .3rem;
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    .analysis-section table tr th:first-child {
+        width: 34%;
+        max-width: none;
+        padding-left: .8rem;
+        text-align: left;
+    }
+
+    .analysis-section table tbody tr td {
+        width: auto;
+    }
+
+    .analysis-section table thead tr th span {
+        display: inline-block;
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
         white-space: nowrap;
     }
 
