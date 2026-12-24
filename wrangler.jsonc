@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers static site: there is no build step, the repo root is served.
+  "name": "sappchat",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}
